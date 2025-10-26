@@ -1,0 +1,36 @@
+{
+  "name": "lab1",
+  "version": "1.0.0",
+  "description": "Лабораторна робота №1. Початок роботи з Node.JS. Пакетний менеджер npm. Фреймворк Express. Пакети для  тестування Jest та Supertest.",
+  "keywords": [
+    "node",
+    "express",
+    "jest",
+    "supertest",
+    "dotenv"
+  ],
+  "homepage": "https://github.com/cerobreath/chstu-scriptlangs#readme",
+  "bugs": {
+    "url": "https://github.com/cerobreath/chstu-scriptlangs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cerobreath/chstu-scriptlangs.git"
+  },
+  "license": "MIT",
+  "author": "Denys Lysenok cerobreath@gmail.com",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "supertest": "^7.1.4"
+  }
+}
